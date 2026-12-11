@@ -1,4 +1,4 @@
-## Ver 1.2.1 Update
+# v1.1 Update
 
-### Changes
-- Made the Pedestrian Decals also Yellow
+## Changes
+- Layouts got updated to fit with the new Layout System
